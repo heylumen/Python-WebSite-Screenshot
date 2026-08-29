@@ -1,5 +1,5 @@
 requests==2.23.0
-lxml==4.5.1
+lxml==6.1.0
 selenium==3.141.0
 pillow
 oss2~=2.15.0
